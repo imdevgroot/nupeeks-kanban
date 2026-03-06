@@ -1,0 +1,228 @@
+{
+  "lastUpdated": "2026-03-03T18:04:11.057Z",
+  "cards": [
+    {
+      "id": "lead-gen-pipeline",
+      "title": "Lead Gen Pipeline v1",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "lead-gen",
+        "core"
+      ],
+      "notes": "Google Places scraper + Brevo cold email pipeline operational. 5 plumber emails sent 3/2.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "generator-v2",
+      "title": "Demo Site Generator v2",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "lead-gen",
+        "dev"
+      ],
+      "notes": "Full rewrite 3/2. 8 niches, SVG icons, light/dark hero per niche. No external photos.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "hair-salon-site",
+      "title": "Hair Salon Demo Site",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "lead-gen",
+        "deployed"
+      ],
+      "notes": "https://the-hair-parlor-on-8th-nupeeks.vercel.app - redeployed 3/2",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "plumber-site",
+      "title": "Plumber Demo Site",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "lead-gen",
+        "deployed"
+      ],
+      "notes": "https://dynamic-plumbers-inglewood-nupeeks.vercel.app - redeployed 3/2",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "stoic-app",
+      "title": "Stoic Daily App",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "own-projects",
+        "deployed"
+      ],
+      "notes": "https://stoic-daily-nupeeks.vercel.app - deployed 3/2",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "sfs-tracker",
+      "title": "SFS Tracker",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "instagram",
+        "deployed"
+      ],
+      "notes": "https://sfs-tracker.vercel.app - live",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "discord-server",
+      "title": "Discord Server Setup",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "ops"
+      ],
+      "notes": "Full channel structure live. Claude usage alert cron active.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "second-brain",
+      "title": "Second Brain Folder",
+      "status": "done",
+      "column": "Done",
+      "tags": [
+        "ops",
+        "docs"
+      ],
+      "notes": "workspace/second-brain/ created 3/2 with projects, ideas, resources, roadmap.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "plumber-cold-emails",
+      "title": "Plumber Cold Email Campaign",
+      "status": "in-progress",
+      "column": "In Progress",
+      "tags": [
+        "lead-gen",
+        "outreach"
+      ],
+      "notes": "5 emails sent 3/2 to LA plumbers. No replies logged as of 3/3 noon.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "electrician-outreach",
+      "title": "Electrician Outreach",
+      "status": "in-progress",
+      "column": "In Progress",
+      "tags": [
+        "lead-gen",
+        "outreach"
+      ],
+      "notes": "Prospects scraped (prospects-electrician.json). Demo sites ready. Emails pending Brevo DNS.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "cleaning-outreach",
+      "title": "Cleaning Service Outreach",
+      "status": "in-progress",
+      "column": "In Progress",
+      "tags": [
+        "lead-gen",
+        "outreach"
+      ],
+      "notes": "prospects-cleaning.json scraped 3/2. Next: generate demo sites + send emails.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "brevo-dns",
+      "title": "Brevo Domain Verification",
+      "status": "blocked",
+      "column": "Blocked",
+      "tags": [
+        "ops",
+        "email"
+      ],
+      "notes": "Barry needs to add DNS records for nupeeks.com. Step-by-step in Discord #brevo-setup-todo.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "email-enrichment",
+      "title": "Email Enrichment (Phone-Only Leads)",
+      "status": "blocked",
+      "column": "Blocked",
+      "tags": [
+        "lead-gen",
+        "tooling"
+      ],
+      "notes": "~40% of prospects are phone-only. Need Hunter.io or Apollo API key to unlock.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "pexels-api",
+      "title": "Pexels API Key Needed",
+      "status": "blocked",
+      "column": "Blocked",
+      "tags": [
+        "yt-pipeline"
+      ],
+      "notes": "YT Shorts image pipeline built but blocked. Free tier at pexels.com/api.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "invoice-gen",
+      "title": "Invoice Generator",
+      "status": "backlog",
+      "column": "Backlog",
+      "tags": [
+        "own-projects"
+      ],
+      "notes": "Spec in second-brain/projects/invoice-gen.md. Quick win - one session.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "yt-title-gen",
+      "title": "YT Title Generator",
+      "status": "backlog",
+      "column": "Backlog",
+      "tags": [
+        "youtube"
+      ],
+      "notes": "Spec in second-brain/projects/yt-title-gen.md. Needs OpenAI key confirmed.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "multi-agent-system",
+      "title": "Multi-Agent System",
+      "status": "backlog",
+      "column": "Backlog",
+      "tags": [
+        "ops",
+        "ai"
+      ],
+      "notes": "Barry approved 3/2. Builder/Scraper/Emailer/Reporter agents. Not started.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "yt-shorts-pipeline",
+      "title": "YouTube Shorts Pipeline",
+      "status": "backlog",
+      "column": "Backlog",
+      "tags": [
+        "youtube",
+        "content"
+      ],
+      "notes": "Pipeline built. Blocked on Pexels API + niche strategy per channel.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    },
+    {
+      "id": "ecommerce-return",
+      "title": "E-Commerce Return",
+      "status": "backlog",
+      "column": "Backlog",
+      "tags": [
+        "revenue"
+      ],
+      "notes": "Barry plans to return. Needs niche + platform decision.",
+      "updatedAt": "2026-03-03T18:04:11.057Z"
+    }
+  ]
+}
